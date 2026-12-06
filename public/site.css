@@ -724,3 +724,4 @@ html.js .led-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(
 @media (min-width:900px){.pj-shot{max-width:520px;justify-self:center}}
 .place .pm .d{text-wrap:balance}
 .place .pm{text-wrap:balance}
+@media (min-width:900px){.pj-list{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;column-gap:28px}.pj-list>*{grid-column:1/-1}.pj-list .repo{grid-template-columns:subgrid}}
